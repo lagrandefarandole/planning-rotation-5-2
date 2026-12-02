@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planning 5/2 des 250 agents – Note à la direction</title>
+<style>
+  :root { --ink:#1f2328; --muted:#59636e; --line:#d8dee4; --accent:#9a6700; --bg:#fff; --soft:#f6f8fa; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2rem; line-height:1.25; margin:0 0 6px; }
+  .date { color:var(--muted); margin-bottom: 32px; }
+  h2 { font-size:1.35rem; margin:40px 0 12px; padding-bottom:6px; border-bottom:2px solid var(--line); }
+  h3 { font-size:1.1rem; margin:28px 0 8px; }
+  p, li { font-size:1rem; }
+  .lead { background:var(--soft); border-left:4px solid var(--accent); padding:16px 20px; border-radius:4px; }
+  .kpis { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; margin:20px 0; }
+  .kpi { border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  .kpi b { display:block; font-size:1.8rem; line-height:1.2; }
+  .kpi span { color:var(--muted); font-size:.9rem; }
+  table { width:100%; border-collapse:collapse; margin:16px 0; font-size:.95rem; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--soft); }
+  td.num { text-align:right; font-variant-numeric: tabular-nums; }
+  .rec { background:#fff8e5; }
+  .note { color:var(--muted); font-size:.92rem; }
+  ul.check { list-style:none; padding-left:0; }
+  ul.check li::before { content:"☐ "; }
+  a.btn { display:inline-block; margin-top:8px; padding:8px 14px; border:1px solid var(--ink); border-radius:6px; color:var(--ink); text-decoration:none; }
+  a.btn:hover { background:var(--soft); }
+  @media (max-width:600px) { .kpis { grid-template-columns:1fr; } table { font-size:.85rem; } }
+  @media print { a.btn { display:none; } main { padding:0; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Planning 5/2 des 250 agents – Note à la direction</h1>
+<div class="date">2 décembre 2026</div>
+
+<h2>Synthèse</h2>
+<div class="lead">
+<p>Avec 250 agents en 5 jours de travail / 2 jours de repos, 7j/7 et en 3 x 8h, nous pouvons tenir <strong>52 postes par quart, soit 156 postes par jour</strong>. Les <strong>94 autres agents sont hors poste chaque jour</strong> : environ 71 en repos hebdomadaire et environ 22 en congé, maladie ou formation. Ces agents de relève font partie des 250.</p>
+<p>Nous recommandons un <strong>cycle rotatif de 21 semaines</strong>. Il garde exactement le même nombre d'agents sur chaque quart, répartit équitablement les nuits et les week-ends et respecte les bonnes pratiques HSE de gestion de la fatigue.</p>
+</div>
+<div class="kpis">
+  <div class="kpi"><b>52</b><span>postes tenus par quart</span></div>
+  <div class="kpi"><b>156</b><span>postes tenus par jour</span></div>
+  <div class="kpi"><b>94</b><span>agents hors poste chaque jour</span></div>
+</div>
+
+<h2>Dimensionnement</h2>
+<p>Chaque agent travaille 5 jours sur 7, donc il faut 1,4 personne pour tenir un poste 7j/7. Avec les congés et les absences, il en faut environ <strong>1,6</strong>.</p>
+<table>
+<tr><th>Indicateur</th><th>Repos hebdomadaire seul</th><th>Avec congés et absences (retenu)</th></tr>
+<tr><td>Postes par quart (3 x 8h)</td><td class="num">59</td><td class="num"><strong>52</strong></td></tr>
+<tr><td>Postes par jour</td><td class="num">177</td><td class="num"><strong>156</strong></td></tr>
+<tr><td>Agents hors poste chaque jour</td><td class="num">73</td><td class="num"><strong>94</strong></td></tr>
+<tr><td>Agents nécessaires par poste tenu 7j/7</td><td class="num">1,4</td><td class="num">1,6</td></tr>
+</table>
+<p>La première colonne n'est pas retenue : dès qu'un agent est absent, un poste reste vide ou quelqu'un fait un double quart, ce qui crée un risque de fatigue.</p>
+<p class="note">Hypothèses à confirmer par les RH : 30 jours calendaires de congé par an, 2,5 % d'absence maladie ou accident, 1,5 % de formation et de visites médicales, soit environ 12 % d'indisponibilité.</p>
+
+<h2>Les trois méthodes étudiées</h2>
+<p>Les trois méthodes tiennent le même nombre de postes (52 par quart) ; elles diffèrent par l'équité, la fatigue et la charge de gestion.</p>
+
+<h3>1. Groupes à repos fixes</h3>
+<p>21 équipes d'environ 12 agents. Chaque équipe se repose toujours les 2 mêmes jours (lun–mar, mar–mer, etc.). Son quart avance (Matin, Après-midi, Nuit) après chaque repos.</p>
+<ul>
+<li><strong>Avantages :</strong> très simple et prévisible ; jamais plus de 5 jours de travail d'affilée.</li>
+<li><strong>Inconvénients :</strong> injuste. Une équipe sur sept a tous les week-ends et quatre n'en ont jamais, ce qui entraîne des plaintes, des échanges de postes et de l'absentéisme.</li>
+</ul>
+
+<h3>2. Cycle rotatif de 21 semaines (recommandé)</h3>
+<p>21 lignes d'environ 12 agents suivent le même modèle, chaque ligne décalée d'une semaine sur la précédente. Les repos et les quarts se déplacent dans la semaine, donc chacun a la même répartition.</p>
+<ul>
+<li><strong>Avantages :</strong> équitable (un week-end complet toutes les 7 semaines pour chacun, même part de nuits) ; bon pour la fatigue (nuits par blocs de 5, rotation vers l'avant, 2 jours de repos entre les blocs) ; exactement 5 lignes sur chaque quart, tous les jours, vérifié sur les 147 jours du cycle.</li>
+<li><strong>Inconvénients :</strong> difficile à construire à la main ; les blocs de travail varient de 4 à 6 jours. Le classeur Excel fourni fait ce travail.</li>
+</ul>
+
+<h3>3. Titulaires de poste et équipe de relève</h3>
+<p>Environ 156 agents sont titulaires d'un poste. Environ 94 agents de relève, eux aussi en 5/2, remplacent au jour le jour les agents en repos, en congé ou malades.</p>
+<ul>
+<li><strong>Avantages :</strong> on voit clairement qui remplace qui ; chaque poste garde la même personne.</li>
+<li><strong>Inconvénients :</strong> les relèves ont des quarts irréguliers, le cas le plus difficile pour la fatigue ; ils prennent les jours les moins prisés et doivent être polyvalents ; il faut les affecter chaque jour.</li>
+</ul>
+
+<h2>Comparaison</h2>
+<table>
+<tr><th>Critère</th><th>1. Repos fixes</th><th class="rec">2. Cycle rotatif 21 semaines</th><th>3. Titulaires + relève</th></tr>
+<tr><td>Postes tenus par quart</td><td>52</td><td class="rec">52</td><td>52</td></tr>
+<tr><td>Équité des week-ends</td><td>Faible : 4 équipes sur 7 n'en ont jamais</td><td class="rec">Égale : un week-end toutes les 7 semaines</td><td>Inégale : les relèves prennent les jours les moins prisés</td></tr>
+<tr><td>Fatigue (HSE)</td><td>Bon : 5 jours maximum d'affilée</td><td class="rec">Bon : 6 jours maximum, nuits par blocs de 5</td><td>Risque : quarts irréguliers des relèves</td></tr>
+<tr><td>Facilité de gestion</td><td>Très facile</td><td class="rec">Facile avec l'outil Excel</td><td>Difficile : affectation quotidienne</td></tr>
+<tr><td>Ajout d'agents</td><td>Équipe la plus petite</td><td class="rec">Ligne la plus petite (automatique)</td><td>Titulaire ou relève</td></tr>
+</table>
+
+<h2>Recommandation</h2>
+<p>Nous recommandons le <strong>cycle rotatif de 21 semaines (méthode 2)</strong>. C'est la seule méthode qui réunit les trois exigences HSE :</p>
+<ul>
+<li><strong>Couverture constante :</strong> exactement 5 lignes, soit environ 60 agents planifiés, sur chaque quart, chaque jour.</li>
+<li><strong>Gestion de la fatigue :</strong> rotation vers l'avant (Matin, Après-midi, Nuit), nuits toujours par blocs de 5, au moins 48 h de repos entre deux blocs, jamais plus de 6 jours d'affilée.</li>
+<li><strong>Équité :</strong> chaque agent a la même part de nuits et un week-end complet toutes les 7 semaines, ce qui réduit les échanges de postes et l'absentéisme.</li>
+</ul>
+
+<h2>Augmentation de l'effectif</h2>
+<p>Un nouvel agent rejoint la ligne la plus petite ; chaque groupe de 21 nouveaux agents ajoute environ 4 postes par quart. Par exemple, pour tenir 60 postes par quart, il faut 288 agents, soit <strong>38 recrutements</strong>.</p>
+
+<h2>Mise en œuvre</h2>
+<p>Un classeur Excel est prêt. Il calcule l'effectif, contient le cycle daté avec un contrôle de couverture par quart et produit le planning individuel des 250 agents ; il remplace un logiciel de planification.</p>
+<a class="btn" href="Rotation_5-2_250_agents_FR.xlsx" download>Télécharger le classeur Excel</a>
+<p>Décisions demandées à la direction :</p>
+<ul class="check">
+<li>Valider le cycle rotatif de 21 semaines</li>
+<li>Faire confirmer par les RH les taux de congés et d'absence</li>
+<li>Fixer la date de démarrage (proposée : lundi 4 janvier 2027)</li>
+<li>Valider le nombre de postes à tenir par quart et, si besoin, les recrutements</li>
+</ul>
+</main>
+</body>
+</html>
